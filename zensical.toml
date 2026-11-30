@@ -1,0 +1,126 @@
+[project]
+site_url = "https://RBandarra.github.io/databricks-dep-notes/"
+site_name = "Caderno Databricks DE Professional"
+site_description = "Notas de estudo para a certificação Databricks Certified Data Engineer Professional"
+site_author = "Rui Bandarra"
+copyright = "Copyright &copy; 2026 Rui Bandarra"
+repo_url = "https://github.com/RBandarra/databricks-dep-notes"
+repo_name = "databricks-dep-notes"
+edit_uri = "edit/main/docs/"
+
+nav = [
+  { "Início" = "index.md" },
+  { "Sobre o exame" = "exame.md" },
+  { "Diário" = "diario.md" },
+  { "Programa" = [
+    { "1. Código para processamento de dados (Python e SQL)" = "seccoes/01-codigo-python-sql.md" },
+    { "2. Ingestão e aquisição de dados" = "seccoes/02-ingestao.md" },
+    { "3. Manipulação de dados" = "seccoes/03-manipulacao.md" },
+    { "4. Monitorização e alertas" = "seccoes/04-monitorizacao.md" },
+    { "5. Otimização de custo e performance" = "seccoes/05-custo-performance.md" },
+    { "6. Segurança e compliance" = "seccoes/06-seguranca-compliance.md" },
+    { "7. Governação de dados" = "seccoes/07-governacao.md" },
+    { "8. Debugging e deploy" = "seccoes/08-debugging-deploy.md" },
+    { "9. Modelação de dados" = "seccoes/09-modelacao.md" },
+  ] },
+  { "Como escrever" = "sobre/como-escrever.md" },
+]
+
+[project.theme]
+# variant = "classic"
+# custom_dir = "overrides"
+# favicon = "images/favicon.png"
+language = "pt"
+features = [
+  "announce.dismiss",
+  "content.action.edit",
+  # "content.action.view",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  # "header.autohide",
+  # "navigation.expand",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  # "navigation.instant.progress",
+  "navigation.path",
+  # "navigation.prune",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+  # "toc.integrate",
+]
+
+# logo = "assets/logo.png"
+
+# [project.theme.icon]
+# logo = "lucide/smile"
+
+# [project.theme.font]
+# text = "Inter"
+# code = "Jetbrains Mono"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Modo claro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Modo escuro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Preferência do sistema"
+
+# [[project.extra.social]]
+# icon = "fontawesome/brands/github"
+# link = "https://github.com/user/repo"
+
+# [[project.extra.social]]
+# icon = "fontawesome/brands/mastodon"
+# link = "https://fosstodon.org/@user"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+# pymdownx.snippets.base_path = "includes"
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}
